@@ -4377,10 +4377,10 @@ lru-cache@^6.0.0:
   dependencies:
     yallist "^4.0.0"
 
-mailgen@^2.0.27:
-  version "2.0.27"
-  resolved "https://registry.npmjs.org/mailgen/-/mailgen-2.0.27.tgz"
-  integrity sha512-k+Q02hK/gI224JRw9FFW/yKgo3SbYOCTbfE0MsXx0YFOR9XMsdOPBhAbHH6fKvyDX6y1r4zvw9QIponQOippFQ==
+mailgen@^2.0.31:
+  version "2.0.31"
+  resolved "https://registry.yarnpkg.com/mailgen/-/mailgen-2.0.31.tgz#c0f453ac0d2bc2f757656cc8fc124137fe3bf080"
+  integrity sha512-HeaW92SwhJuP83Nfk+FdFxbtlXmxfe8//SQxnXRkMx/QIZqVSWGhu7gakq8LIebxGR/Ws0JpgXRd24eaZ9uJgQ==
   dependencies:
     ejs "^3.1.6"
     he "^1.2.0"
